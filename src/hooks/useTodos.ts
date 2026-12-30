@@ -45,7 +45,7 @@ export default function useTodos(setTodos: React.Dispatch<React.SetStateAction<T
             console.error("Failed to get AI summary:", err);
         }
     };
-    
+    // TODO: Add useReducer to stop race conditions met from categorization
     const addTodo = (text: string) => {
         const newTodo: Todo = {
             id: crypto.randomUUID(),
